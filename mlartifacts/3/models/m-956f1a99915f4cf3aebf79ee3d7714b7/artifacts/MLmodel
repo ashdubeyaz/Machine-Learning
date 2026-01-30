@@ -1,0 +1,43 @@
+artifact_path: mlflow-artifacts:/3/models/m-956f1a99915f4cf3aebf79ee3d7714b7/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.12.8
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.8.0
+is_signature_from_type_hint: false
+mlflow_version: 3.8.1
+model_id: m-956f1a99915f4cf3aebf79ee3d7714b7
+model_size_bytes: 13032915
+model_uuid: m-956f1a99915f4cf3aebf79ee3d7714b7
+prompts: null
+run_id: 2f31d12a6b1f402897bcf830ef9dc891
+saved_input_example_info:
+  artifact_path: input_example.json
+  pandas_orient: split
+  serving_input_path: serving_input_example.json
+  type: dataframe
+signature:
+  inputs: '[{"type": "long", "name": "age", "required": true}, {"type": "string",
+    "name": "job", "required": false}, {"type": "string", "name": "marital", "required":
+    true}, {"type": "string", "name": "education", "required": false}, {"type": "string",
+    "name": "default", "required": true}, {"type": "long", "name": "balance", "required":
+    true}, {"type": "string", "name": "housing", "required": true}, {"type": "string",
+    "name": "loan", "required": true}, {"type": "string", "name": "contact", "required":
+    false}, {"type": "long", "name": "day_of_week", "required": true}, {"type": "string",
+    "name": "month", "required": true}, {"type": "long", "name": "duration", "required":
+    true}, {"type": "long", "name": "campaign", "required": true}, {"type": "long",
+    "name": "pdays", "required": true}, {"type": "long", "name": "previous", "required":
+    true}, {"type": "string", "name": "poutcome", "required": false}]'
+  outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "int64", "shape": [-1]}}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2026-01-28 18:05:15.165993'

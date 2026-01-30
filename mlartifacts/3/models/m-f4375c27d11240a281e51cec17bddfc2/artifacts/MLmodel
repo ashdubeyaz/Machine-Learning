@@ -1,0 +1,38 @@
+artifact_path: mlflow-artifacts:/3/models/m-f4375c27d11240a281e51cec17bddfc2/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.12.8
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.8.0
+is_signature_from_type_hint: false
+mlflow_version: 3.8.1
+model_id: m-f4375c27d11240a281e51cec17bddfc2
+model_size_bytes: 4718
+model_uuid: m-f4375c27d11240a281e51cec17bddfc2
+prompts: null
+run_id: 2cf7f9e2656e4fbeb15df1572e0c0f70
+signature:
+  inputs: '[{"type": "long", "name": "age", "required": true}, {"type": "string",
+    "name": "job", "required": false}, {"type": "string", "name": "marital", "required":
+    true}, {"type": "string", "name": "education", "required": false}, {"type": "string",
+    "name": "default", "required": true}, {"type": "long", "name": "balance", "required":
+    true}, {"type": "string", "name": "housing", "required": true}, {"type": "string",
+    "name": "loan", "required": true}, {"type": "string", "name": "contact", "required":
+    false}, {"type": "long", "name": "day_of_week", "required": true}, {"type": "string",
+    "name": "month", "required": true}, {"type": "long", "name": "duration", "required":
+    true}, {"type": "long", "name": "campaign", "required": true}, {"type": "long",
+    "name": "pdays", "required": true}, {"type": "long", "name": "previous", "required":
+    true}, {"type": "string", "name": "poutcome", "required": false}]'
+  outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "int64", "shape": [-1]}}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2026-01-27 20:04:51.850505'

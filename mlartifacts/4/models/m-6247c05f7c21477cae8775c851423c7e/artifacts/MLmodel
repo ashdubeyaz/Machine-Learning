@@ -1,0 +1,39 @@
+artifact_path: mlflow-artifacts:/4/models/m-6247c05f7c21477cae8775c851423c7e/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.12.8
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.8.0
+is_signature_from_type_hint: false
+mlflow_version: 3.8.1
+model_id: m-6247c05f7c21477cae8775c851423c7e
+model_size_bytes: 8251956
+model_uuid: m-6247c05f7c21477cae8775c851423c7e
+prompts: null
+run_id: 57fa311782504628925c42f0b82bd3cd
+saved_input_example_info:
+  artifact_path: input_example.json
+  pandas_orient: split
+  serving_input_path: serving_input_example.json
+  type: dataframe
+signature:
+  inputs: '[{"type": "long", "name": "age", "required": true}, {"type": "string",
+    "name": "marital", "required": true}, {"type": "string", "name": "education",
+    "required": false}, {"type": "string", "name": "housing", "required": true}, {"type":
+    "string", "name": "loan", "required": true}, {"type": "long", "name": "day_of_week",
+    "required": true}, {"type": "string", "name": "month", "required": true}, {"type":
+    "long", "name": "duration", "required": true}, {"type": "long", "name": "campaign",
+    "required": true}, {"type": "string", "name": "poutcome", "required": false}]'
+  outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "int64", "shape": [-1]}}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2026-01-31 18:54:12.587609'

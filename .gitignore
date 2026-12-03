@@ -1,3 +1,5 @@
 # Ignore all BSP files
 *.bsp
 
+machinelearn/
+machinelearn312/
